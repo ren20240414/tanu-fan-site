@@ -1,6 +1,7 @@
 # tanu fan site
 
 歌ライバー tanuさんとリスナーたちの物語を、森の旅になぞらえて紹介するファンサイトです。
+https://ren20240414.github.io/tanu-fan-site/
 
 ## ページ構成
 
